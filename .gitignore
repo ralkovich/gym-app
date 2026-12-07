@@ -1,0 +1,41 @@
+# ============================================================
+# ПУБЛИЧНЫЙ РЕПОЗИТОРИЙ. Личные данные сюда не попадают никогда.
+# Приватные файлы живут в папке проекта Claude и в Google Таблице.
+# ============================================================
+
+# Приватная папка для локальной работы (конфиг атлета, выгрузки, бэкапы)
+private/
+data/
+out/
+backups/
+
+# История, профиль, программа с весами, экспорты, ТГ-логи
+gym_history*.json
+gym_sets*.csv
+athlete-profile*.md
+athlete_config*.json
+program-*.md
+chatgpt_summary*.md
+gym_sheet_export*
+tg_*.txt
+*.backup.json
+*-backup-*.json
+
+# Адрес Apps Script, токены, ключи
+.env
+.env.*
+*.secret
+*.secrets
+secrets*
+config.local.*
+apps-script.local.*
+.clasp.json
+.clasprc.json
+
+# Служебное
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+.idea/
+node_modules/
