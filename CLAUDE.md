@@ -41,7 +41,8 @@
 ```
 app/        PWA (vanilla JS, без сборки) → GitHub Pages
 tools/      build_base.py (сборка истории из логов), render_program.py, check_private.py
-docs/       decisions, roadmap, mvp-spec, science
+docs/       decisions, roadmap (блок-схема — обновлять по факту шагов), mvp-spec, science
+tests/      тесты логики на синтетических данных
 .github/    privacy-check, deploy-pages
 ```
 
@@ -52,6 +53,7 @@ python3 -I tools/build_base.py <gym_sheet_export.txt> <tg_2026-08_09.txt> <out_d
     --config <athlete_config.json>
 python3 -I tools/render_program.py <out_dir>/gym_history.json <program-*.md>
 python3 -I tools/check_private.py
+node tests/logic.test.js      # тесты логики (синтетические данные)
 # локальный просмотр PWA
 python3 -m http.server -d app 8000
 ```

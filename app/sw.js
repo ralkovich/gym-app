@@ -1,8 +1,8 @@
 // Service worker: offline-first cache of the app shell.
 // Bump VERSION on every release so phones pick up the new files.
-const VERSION = "0.1.0";
+const VERSION = "0.2.0";
 const CACHE = `gym-${VERSION}`;
-const SHELL = ["./", "index.html", "app.js", "style.css", "manifest.webmanifest",
+const SHELL = ["./", "index.html", "logic.js", "db.js", "app.js", "style.css", "manifest.webmanifest",
   "icons/icon-180.png", "icons/icon-192.png", "icons/icon-512.png"];
 
 self.addEventListener("install", (e) => {
